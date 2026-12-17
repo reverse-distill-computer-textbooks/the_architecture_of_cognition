@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Start here",
+    "file": "docs/start.md"
+  },
+  {
+    "title": "1. Production rules and the ACT architecture",
+    "file": "docs/01.md"
+  },
+  {
+    "title": "2. How knowledge is represented",
+    "file": "docs/02.md"
+  },
+  {
+    "title": "3. How activation moves through memory",
+    "file": "docs/03.md"
+  },
+  {
+    "title": "4. Choosing what to think or do next",
+    "file": "docs/04.md"
+  },
+  {
+    "title": "5. Remembering declarative facts",
+    "file": "docs/05.md"
+  },
+  {
+    "title": "6. How skills become procedures",
+    "file": "docs/06.md"
+  },
+  {
+    "title": "7. Learning to generate language",
+    "file": "docs/07.md"
+  }
+]
